@@ -1,3 +1,5 @@
+> **Archived:** This extension is merged into [pi-model-fixes](https://github.com/DecibillyJoel/pi-model-fixes). Install `pi-model-fixes` instead.
+
 # pi-reasoning-replay-fix
 
 A pi extension that repairs replayed reasoning-model turns that carry a tool call but no reasoning item.
